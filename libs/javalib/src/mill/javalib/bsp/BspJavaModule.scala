@@ -1,8 +1,11 @@
 package mill.javalib.bsp
 
+import java.net.URI
 import java.nio.file.Path
 
+import coursier.Fetch
 import mill.api.daemon.internal.bsp.BspJavaModuleApi
+import mill.api.daemon.internal.bsp.BspJavaModuleApi.MvnDependencyModule
 import mill.Task
 import mill.api.daemon.internal.{EvaluatorApi, internal}
 import mill.api.ModuleCtx
@@ -60,24 +63,41 @@ trait BspJavaModule extends mill.api.Module with BspJavaModuleApi {
     )
   }
 
-  override private[mill] def bspBuildTargetDependencyModules
-      : Task.Simple[(
-          mvnDeps: Seq[(String, String, String)],
-          unmanagedClasspath: Seq[Path]
-      )] = Task {
-    (
-      // full list of dependencies, including transitive ones
-      jm.millResolver()
-        .resolution(
-          Seq(
-            jm.coursierDependencyTask().withConfiguration(coursier.core.Configuration.provided),
-            jm.coursierDependencyTask()
-          )
-        )
-        .orderedDependencies
-        .map { d => (d.module.organization.value, d.module.repr, d.version) },
-      jm.unmanagedClasspath().map(_.path.toNIO)
-    )
+  /** The resolved dependencies with their jars and sources jars */
+  private[mill] def bspMvnDependencyModules: Task.Simple[Seq[MvnDependencyModule]] = Task {
+    val resolved = jm.resolvedMvnDeps0(sources = false)()
+    // a resolution has one version per module
+    def filesByModule(result: Fetch.Result) =
+      result.detailedArtifacts0
+        .groupMap((dep, _, _, _) => dep.module)((_, _, _, file) => os.Path(file).toNIO)
+        .view.mapValues(_.distinct).toMap
+    val jars = filesByModule(resolved)
+    val sourcesJars = filesByModule(jm.resolvedMvnDeps0(sources = true)())
+    // full list of dependencies, including transitive ones
+    resolved.resolution.orderedDependencies.distinctBy(_.module).map { d =>
+      (
+        organization = d.module.organization.value,
+        name = d.module.name.value,
+        version = d.version,
+        jars = jars.getOrElse(d.module, Nil),
+        sourcesJars = sourcesJars.getOrElse(d.module, Nil)
+      )
+    }
+  }
+
+  override private[mill] def bspBuildTargetDependencyModules: Task[EvaluatorApi => (
+      mvnDeps: Seq[MvnDependencyModule],
+      classpathJars: Seq[Path]
+  )] = Task.Anon {
+    val mvnDeps = bspMvnDependencyModules()
+    val classpath = jm.bspCompileClasspath(needsToMergeResourcesIntoCompileDest = false)()
+    (ev: EvaluatorApi) =>
+      (
+        mvnDeps = mvnDeps,
+        classpathJars = classpath(ev)
+          .map(uri => Path.of(URI(uri)))
+          .filter(_.getFileName.toString.endsWith(".jar"))
+      )
   }
 
   override private[mill] def bspBuildTargetSources

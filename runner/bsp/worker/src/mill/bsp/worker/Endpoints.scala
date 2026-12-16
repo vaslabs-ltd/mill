@@ -14,6 +14,7 @@ import mill.bsp.worker.Utils.{
   sanitizeUri
 }
 
+import java.nio.file.Path
 import java.util.concurrent.CompletableFuture
 import scala.jdk.CollectionConverters.*
 import scala.util.Try
@@ -276,13 +277,42 @@ trait MillBspEndpoints extends BuildServer with MillTestBuildServer with Endpoin
       requestDescription = "Getting external dependencies of {}",
       originId = ""
     ) { (ctx, _) =>
-      val deps = ctx.value.mvnDeps.collect {
-        case (org, repr, version) if org != "mill-internal" =>
-          DependencyModule(repr, version)
+      val res = ctx.value(ctx.evaluator)
+      def artifact(jar: Path, classifier: Option[String]) = {
+        val artifact = MavenDependencyModuleArtifact(sanitizeUri(jar))
+        classifier.foreach(artifact.setClassifier)
+        artifact
+      }
+      def module(
+          organization: String,
+          name: String,
+          version: String,
+          artifacts: Seq[MavenDependencyModuleArtifact]
+      ) = {
+        val module = DependencyModule(if (organization.isEmpty) name else s"$organization:$name", version)
+        if (artifacts.nonEmpty) {
+          module.setDataKind(DependencyModuleDataKind.MAVEN)
+          module.setData(MavenDependencyModule(organization, name, version, artifacts.asJava))
+        }
+        module
       }
 
-      val unmanaged = ctx.value.unmanagedClasspath.map { dep =>
-        DependencyModule(s"unmanaged-${dep.getFileName}", "")
+      val classpathJars = res.classpathJars.toSet
+      // only the jars of a dependency that are on the class path
+      val mvnDeps = res.mvnDeps
+        .filter(_.organization != "mill-internal")
+        .map(dep => (dep, dep.jars.filter(classpathJars)))
+      val deps = mvnDeps.map { (dep, jars) =>
+        val artifacts =
+          if (jars.isEmpty) Nil
+          else jars.map(artifact(_, None)) ++ dep.sourcesJars.map(artifact(_, Some("sources")))
+        module(dep.organization, dep.name, dep.version, artifacts)
+      }
+
+      // class path jars that aren't from a dependency, e.g. unmanaged jars
+      val depJars = mvnDeps.flatMap(_._2).toSet
+      val unmanaged = res.classpathJars.filterNot(depJars).distinct.map { jar =>
+        module("", s"unmanaged-${jar.getFileName}", "", Seq(artifact(jar, None)))
       }
       DependencyModulesItem(ctx.id, (deps ++ unmanaged).asJava)
 

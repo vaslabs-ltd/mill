@@ -14,10 +14,14 @@ trait BspJavaModuleApi extends ModuleApi {
           unmanagedClasspath: Seq[java.nio.file.Path]
       )]
 
+  /**
+   * The resolved dependencies with their jars and sources jars, and the jars of
+   * the compile class path
+   */
   private[mill] def bspBuildTargetDependencyModules
-      : TaskApi[(
-          mvnDeps: Seq[(String, String, String)],
-          unmanagedClasspath: Seq[java.nio.file.Path]
+      : TaskApi[EvaluatorApi => (
+          mvnDeps: Seq[BspJavaModuleApi.MvnDependencyModule],
+          classpathJars: Seq[java.nio.file.Path]
       )]
 
   private[mill] def bspBuildTargetSources
@@ -64,4 +68,16 @@ trait BspJavaModuleApi extends ModuleApi {
 
   private[mill] def bspLoggingTest: TaskApi[Unit]
 
+}
+
+object BspJavaModuleApi {
+
+  /** A resolved dependency with its jars and sources jars */
+  type MvnDependencyModule = (
+      organization: String,
+      name: String,
+      version: String,
+      jars: Seq[java.nio.file.Path],
+      sourcesJars: Seq[java.nio.file.Path]
+  )
 }

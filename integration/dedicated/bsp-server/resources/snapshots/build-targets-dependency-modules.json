@@ -7,11 +7,41 @@
       "modules": [
         {
           "name": "ch.qos.logback:logback-core",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "ch.qos.logback",
+            "name": "logback-core",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ch/qos/logback/logback-core/<version>/logback-core-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ch/qos/logback/logback-core/<version>/logback-core-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -22,11 +52,41 @@
       "modules": [
         {
           "name": "ch.qos.logback:logback-core",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "ch.qos.logback",
+            "name": "logback-core",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ch/qos/logback/logback-core/<version>/logback-core-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ch/qos/logback/logback-core/<version>/logback-core-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -37,7 +97,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -48,7 +123,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -59,7 +149,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -70,7 +175,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -81,7 +201,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -98,23 +233,79 @@
       "modules": [
         {
           "name": "com.github.sbt:junit-interface",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.github.sbt",
+            "name": "junit-interface",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/github/sbt/junit-interface/<version>/junit-interface-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/github/sbt/junit-interface/<version>/junit-interface-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "junit:junit",
-          "version": "..."
-        },
-        {
-          "name": "junit:junit",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "junit",
+            "name": "junit",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-sbt:test-interface",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-sbt",
+            "name": "test-interface",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.hamcrest:hamcrest-core",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.hamcrest",
+            "name": "hamcrest-core",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -125,11 +316,41 @@
       "modules": [
         {
           "name": "org.jetbrains.kotlin:kotlin-stdlib",
-          "version": "<kotlin-version>"
+          "version": "<kotlin-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.jetbrains.kotlin",
+            "name": "kotlin-stdlib",
+            "version": "<kotlin-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/<kotlin-version>/kotlin-stdlib-<kotlin-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/<kotlin-version>/kotlin-stdlib-<kotlin-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.jetbrains:annotations",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.jetbrains",
+            "name": "annotations",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/jetbrains/annotations/<annotations-version>/annotations-<annotations-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/jetbrains/annotations/<annotations-version>/annotations-<annotations-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -140,7 +361,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -151,27 +387,98 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:utest_2.13",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "utest_2.13",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/utest_2.13/0.8.5/utest_2.13-0.8.5.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/utest_2.13/0.8.5/utest_2.13-0.8.5-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-sbt:test-interface",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-sbt",
+            "name": "test-interface",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.portable-scala:portable-scala-reflect_2.13",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.portable-scala",
+            "name": "portable-scala-reflect_2.13",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/portable-scala/portable-scala-reflect_2.13/1.1.3/portable-scala-reflect_2.13-1.1.3.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/portable-scala/portable-scala-reflect_2.13/1.1.3/portable-scala-reflect_2.13-1.1.3-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-lang:scala-reflect",
-          "version": "<scala-version>"
-        },
-        {
-          "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-reflect",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-reflect/<scala-version>/scala-reflect-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-reflect/<scala-version>/scala-reflect-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -182,15 +489,60 @@
       "modules": [
         {
           "name": "junit:junit",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "junit",
+            "name": "junit",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.hamcrest:hamcrest-core",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.hamcrest",
+            "name": "hamcrest-core",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -207,39 +559,174 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala3-version>"
+          "version": "<scala3-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala3-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala3-version>/scala-library-<scala3-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala3-version>/scala-library-<scala3-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:pprint_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "pprint_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/pprint_3/<version>/pprint_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/pprint_3/<version>/pprint_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:os-lib_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "os-lib_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_3/<version>/os-lib_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_3/<version>/os-lib_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle_3/<version>/upickle_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle_3/<version>/upickle_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:requests_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "requests_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/requests_3/<version>/requests_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/requests_3/<version>/requests_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:mainargs_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "mainargs_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_3/<version>/mainargs_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_3/<version>/mainargs_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:scalatags_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "scalatags_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/scalatags_3/<version>/scalatags_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/scalatags_3/<version>/scalatags_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:fansi_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "fansi_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/fansi_3/<version>/fansi_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/fansi_3/<version>/fansi_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:sourcecode_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "sourcecode_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_3/<version>/sourcecode_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_3/<version>/sourcecode_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-lang:scala3-library_3",
@@ -247,35 +734,136 @@
         },
         {
           "name": "com.lihaoyi:geny_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "geny_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/geny_3/<version>/geny_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/geny_3/<version>/geny_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:os-zip",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "os-zip",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-zip/<version>/os-zip-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-zip/<version>/os-zip-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:ujson_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "ujson_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/ujson_3/<version>/ujson_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/ujson_3/<version>/ujson_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upack_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upack_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upack_3/<version>/upack_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upack_3/<version>/upack_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle-implicits_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle-implicits_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-implicits_3/<version>/upickle-implicits_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-implicits_3/<version>/upickle-implicits_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-lang.modules:scala-collection-compat_3",
-          "version": "..."
-        },
-        {
-          "name": "org.scala-lang:scala-library",
-          "version": "<scala3-version>"
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang.modules",
+            "name": "scala-collection-compat_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_3/<version>/scala-collection-compat_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_3/<version>/scala-collection-compat_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle-core_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle-core_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_3/<version>/upickle-core_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_3/<version>/upickle-core_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -286,31 +874,136 @@
       "modules": [
         {
           "name": "net.sourceforge.argparse4j:argparse4j",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "net.sourceforge.argparse4j",
+            "name": "argparse4j",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.thymeleaf:thymeleaf",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.thymeleaf",
+            "name": "thymeleaf",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "ognl:ognl",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "ognl",
+            "name": "ognl",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.attoparser:attoparser",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.attoparser",
+            "name": "attoparser",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.unbescape:unbescape",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.unbescape",
+            "name": "unbescape",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.javassist:javassist",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.javassist",
+            "name": "javassist",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -321,75 +1014,341 @@
       "modules": [
         {
           "name": "com.github.sbt:junit-interface",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.github.sbt",
+            "name": "junit-interface",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/github/sbt/junit-interface/<version>/junit-interface-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/github/sbt/junit-interface/<version>/junit-interface-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.guava:guava",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.guava",
+            "name": "guava",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/guava/guava/<version>/guava-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/guava/guava/<version>/guava-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "net.sourceforge.argparse4j:argparse4j",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "net.sourceforge.argparse4j",
+            "name": "argparse4j",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.thymeleaf:thymeleaf",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.thymeleaf",
+            "name": "thymeleaf",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "junit:junit",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "junit",
+            "name": "junit",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/junit/junit/<version>/junit-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-sbt:test-interface",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-sbt",
+            "name": "test-interface",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/<version>/test-interface-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.guava:failureaccess",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.guava",
+            "name": "failureaccess",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/guava/failureaccess/<version>/failureaccess-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/guava/failureaccess/<version>/failureaccess-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.guava:listenablefuture",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.guava",
+            "name": "listenablefuture",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/guava/listenablefuture/<version>/listenablefuture-<version>.jar"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.code.findbugs:jsr305",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.code.findbugs",
+            "name": "jsr305",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/code/findbugs/jsr305/<version>/jsr305-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/code/findbugs/jsr305/<version>/jsr305-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.checkerframework:checker-qual",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.checkerframework",
+            "name": "checker-qual",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/checkerframework/checker-qual/<version>/checker-qual-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/checkerframework/checker-qual/<version>/checker-qual-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.errorprone:error_prone_annotations",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.errorprone",
+            "name": "error_prone_annotations",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/errorprone/error_prone_annotations/<version>/error_prone_annotations-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/errorprone/error_prone_annotations/<version>/error_prone_annotations-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.google.j2objc:j2objc-annotations",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.google.j2objc",
+            "name": "j2objc-annotations",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/j2objc/j2objc-annotations/<version>/j2objc-annotations-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/google/j2objc/j2objc-annotations/<version>/j2objc-annotations-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "ognl:ognl",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "ognl",
+            "name": "ognl",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.attoparser:attoparser",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.attoparser",
+            "name": "attoparser",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.unbescape:unbescape",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.unbescape",
+            "name": "unbescape",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.hamcrest:hamcrest-core",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.hamcrest",
+            "name": "hamcrest-core",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/<version>/hamcrest-core-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.javassist:javassist",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.javassist",
+            "name": "javassist",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -400,31 +1359,136 @@
       "modules": [
         {
           "name": "net.sourceforge.argparse4j:argparse4j",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "net.sourceforge.argparse4j",
+            "name": "argparse4j",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/net/sourceforge/argparse4j/argparse4j/<version>/argparse4j-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.thymeleaf:thymeleaf",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.thymeleaf",
+            "name": "thymeleaf",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/thymeleaf/thymeleaf/<version>/thymeleaf-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "ognl:ognl",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "ognl",
+            "name": "ognl",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/ognl/ognl/<version>/ognl-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.attoparser:attoparser",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.attoparser",
+            "name": "attoparser",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/attoparser/attoparser/<version>/attoparser-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.unbescape:unbescape",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.unbescape",
+            "name": "unbescape",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/unbescape/unbescape/<version>/unbescape-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.slf4j:slf4j-api",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/slf4j/slf4j-api/<version>/slf4j-api-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.javassist:javassist",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.javassist",
+            "name": "javassist",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/javassist/javassist/<version>/javassist-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -435,39 +1499,174 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala3-version>"
+          "version": "<scala3-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala3-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala3-version>/scala-library-<scala3-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala3-version>/scala-library-<scala3-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:pprint_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "pprint_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/pprint_3/<version>/pprint_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/pprint_3/<version>/pprint_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:os-lib_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "os-lib_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_3/<version>/os-lib_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-lib_3/<version>/os-lib_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle_3/<version>/upickle_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle_3/<version>/upickle_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:requests_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "requests_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/requests_3/<version>/requests_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/requests_3/<version>/requests_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:mainargs_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "mainargs_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_3/<version>/mainargs_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/mainargs_3/<version>/mainargs_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:scalatags_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "scalatags_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/scalatags_3/<version>/scalatags_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/scalatags_3/<version>/scalatags_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:fansi_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "fansi_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/fansi_3/<version>/fansi_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/fansi_3/<version>/fansi_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:sourcecode_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "sourcecode_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_3/<version>/sourcecode_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/sourcecode_3/<version>/sourcecode_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-lang:scala3-library_3",
@@ -475,35 +1674,136 @@
         },
         {
           "name": "com.lihaoyi:geny_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "geny_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/geny_3/<version>/geny_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/geny_3/<version>/geny_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:os-zip",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "os-zip",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-zip/<version>/os-zip-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/os-zip/<version>/os-zip-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:ujson_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "ujson_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/ujson_3/<version>/ujson_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/ujson_3/<version>/ujson_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upack_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upack_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upack_3/<version>/upack_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upack_3/<version>/upack_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle-implicits_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle-implicits_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-implicits_3/<version>/upickle-implicits_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-implicits_3/<version>/upickle-implicits_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "org.scala-lang.modules:scala-collection-compat_3",
-          "version": "..."
-        },
-        {
-          "name": "org.scala-lang:scala-library",
-          "version": "<scala3-version>"
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang.modules",
+            "name": "scala-collection-compat_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_3/<version>/scala-collection-compat_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_3/<version>/scala-collection-compat_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         },
         {
           "name": "com.lihaoyi:upickle-core_3",
-          "version": "..."
+          "version": "...",
+          "dataKind": "maven",
+          "data": {
+            "organization": "com.lihaoyi",
+            "name": "upickle-core_3",
+            "version": "...",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_3/<version>/upickle-core_3-<version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/com/lihaoyi/upickle-core_3/<version>/upickle-core_3-<version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     },
@@ -520,7 +1820,22 @@
       "modules": [
         {
           "name": "org.scala-lang:scala-library",
-          "version": "<scala-version>"
+          "version": "<scala-version>",
+          "dataKind": "maven",
+          "data": {
+            "organization": "org.scala-lang",
+            "name": "scala-library",
+            "version": "<scala-version>",
+            "artifacts": [
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>.jar"
+              },
+              {
+                "uri": "file:///coursier-cache/https/repo1.maven.org/maven2/org/scala-lang/scala-library/<scala-version>/scala-library-<scala-version>-sources.jar",
+                "classifier": "sources"
+              }
+            ]
+          }
         }
       ]
     }

@@ -1,5 +1,5 @@
 package build.libs.javalib
-import com.github.lolgab.mill.mima.{Problem, ProblemFilter}
+import com.github.lolgab.mill.mima.{IncompatibleResultTypeProblem, Problem, ProblemFilter}
 
 import scala.util.Properties
 import scala.util.chaining.*
@@ -59,7 +59,10 @@ object `package` extends MillStableScalaModule {
       // This was `private[mill]`, package private doesn't have the JVM bytecode equivalent, so mima can't check it.
       ProblemFilter.exclude[Problem]("mill.javalib.PublishModule.checkSonatypeCreds"),
       ProblemFilter.exclude[Problem]("mill.javalib.publish.SonatypeHelpers.getArtifactMappings"),
-      ProblemFilter.exclude[Problem]("mill.javalib.publish.PublishInfo.parseFromFile")
+      ProblemFilter.exclude[Problem]("mill.javalib.publish.PublishInfo.parseFromFile"),
+      ProblemFilter.exclude[IncompatibleResultTypeProblem](
+        "mill.javalib.bsp.BspJavaModule#Wrap#internalBspJavaModule.bspBuildTargetDependencyModules"
+      )
     )
 
   object backgroundwrapper extends MillPublishJavaModule with MillJavaModule {
