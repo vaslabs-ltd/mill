@@ -1228,7 +1228,7 @@ trait JavaModule
   }
 
   private[mill] def resolvedMvnDeps0(sources: Boolean) = Task.Anon {
-    millResolver().classpath(
+    millResolver().fetchArtifacts(
       Seq(
         BoundDep(
           coursierDependencyTask().withConfiguration(cs.Configuration.provided),
@@ -1262,7 +1262,7 @@ trait JavaModule
         if (warn.nonEmpty) Task.log.warn(warn.mkString("\n"))
       )
     }
-    resolvedMvnDeps0(sources = false)()
+    Lib.classpathOf(resolvedMvnDeps0(sources = false)())
   }
 
   /**
@@ -1287,7 +1287,7 @@ trait JavaModule
    * exact source code you are compiling and running against.
    */
   def resolvedMvnSources: T[PathRef] = Task {
-    for (jar <- resolvedMvnDeps0(sources = true)()) {
+    for (jar <- Lib.classpathOf(resolvedMvnDeps0(sources = true)())) {
       val jarName = jar.path.last.stripSuffix(".jar")
       os.unzip(jar.path, Task.dest / jarName)
     }

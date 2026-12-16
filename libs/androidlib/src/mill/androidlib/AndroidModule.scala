@@ -401,7 +401,7 @@ trait AndroidModule extends JavaModule { outer =>
 
   /** Same resolution as [[resolvedMvnDeps]], so sources match the classpath versions. */
   override def bspMvnDependencySources: T[Seq[PathRef]] = Task {
-    resolvedMvnDeps0(sources = true)()
+    Lib.classpathOf(resolvedMvnDeps0(sources = true)())
   }
 
   /** [[compileClasspath]], so BSP clients get the AARs' `classes.jar`s instead of the `.aar` files. */

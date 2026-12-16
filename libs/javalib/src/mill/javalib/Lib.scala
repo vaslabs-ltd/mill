@@ -5,8 +5,8 @@ import com.lihaoyi.unroll
 import coursier.core.BomDependency
 import coursier.params.ResolutionParams
 import coursier.util.Task
-import coursier.{Dependency, Repository, Resolution, Type}
-import mill.api.{TaskCtx, PathRef}
+import coursier.{Dependency, Fetch, Repository, Resolution, Type}
+import mill.api.{BuildCtx, TaskCtx, PathRef}
 import mill.api.Result
 import mill.javalib.api.JvmWorkerUtil.*
 
@@ -101,6 +101,12 @@ object Lib {
 
     res.map(_.map(_.withRevalidateOnce))
   }
+
+  /** The class path of a [[CoursierModule.Resolver.fetchArtifacts]] result */
+  def classpathOf(fetched: Fetch.Result): Seq[PathRef] =
+    BuildCtx.withFilesystemCheckerDisabled {
+      fetched.files.map(f => PathRef(os.Path(f), quick = true).withRevalidateOnce)
+    }
 
   /** Artifact names for the Scala compiler (without library) */
   def scalaCompilerArtifacts(scalaVersion: String): Seq[String] =

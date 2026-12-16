@@ -261,20 +261,9 @@ object CoursierModule {
         mapDependencies: Option[Dependency => Dependency] = null,
         @unroll boms: IterableOnce[BomDependency] = Nil
     )(using ctx: mill.api.TaskCtx): Seq[PathRef] =
-      Lib.resolveDependencies(
-        repositories = repositories,
-        deps = deps.iterator.map(summon[CoursierModule.Resolvable[T]].bind(_, bind)),
-        sources = sources,
-        artifactTypes = artifactTypes,
-        mapDependencies = Option(mapDependencies).getOrElse(this.mapDependencies),
-        customizer = customizer,
-        coursierCacheCustomizer = coursierCacheCustomizer,
-        ctx = Some(ctx),
-        resolutionParams = resolutionParamsMapOpt.fold(resolutionParams)(_(resolutionParams)),
-        checkGradleModules = checkGradleModules,
-        config = config,
-        boms = boms
-      ).get
+      Lib.classpathOf(
+        fetchArtifacts(deps, sources, artifactTypes, resolutionParamsMapOpt, mapDependencies, boms)
+      )
 
     /**
      * Raw coursier resolution of the passed dependencies
@@ -308,20 +297,30 @@ object CoursierModule {
      */
     def fetchArtifacts[T: CoursierModule.Resolvable](
         deps: IterableOnce[T],
-        sources: Boolean = false
+        sources: Boolean = false,
+        @unroll artifactTypes: Option[Set[coursier.Type]] = None,
+        @unroll resolutionParamsMapOpt: Option[ResolutionParams => ResolutionParams] = None,
+        @unroll mapDependencies: Option[Dependency => Dependency] = null,
+        @unroll boms: IterableOnce[BomDependency] = Nil
     )(implicit ctx: mill.api.TaskCtx): Fetch.Result = {
       val deps0 = deps
         .iterator
         .map(implicitly[CoursierModule.Resolvable[T]].bind(_, bind))
         .toSeq
       Jvm.fetchArtifacts(
-        repositories,
-        deps0.map(_.dep),
+        repositories = repositories,
+        deps = deps0.map(_.dep),
+        force = deps0.filter(_.force).map(_.dep),
         sources = sources,
+        mapDependencies = Option(mapDependencies).getOrElse(this.mapDependencies),
+        customizer = customizer,
         ctx = Some(ctx),
-        resolutionParams = resolutionParams,
+        coursierCacheCustomizer = coursierCacheCustomizer,
+        artifactTypes = artifactTypes,
+        resolutionParams = resolutionParamsMapOpt.fold(resolutionParams)(_(resolutionParams)),
         checkGradleModules = checkGradleModules,
-        config = config
+        config = config,
+        boms = boms
       ).get
     }
 
